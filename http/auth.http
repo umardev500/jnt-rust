@@ -1,0 +1,19 @@
+@baseUrl = http://127.0.0.1:3000
+
+### Login Berhasil
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "budi@example.com",
+  "password": "secret123"
+}
+
+### Login Gagal (Validasi Kosong)
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "",
+  "password": ""
+}
